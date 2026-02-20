@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>JEE Practice Test Archive</title>
+  <link rel="stylesheet" href="assets/style.css" />
+  <meta name="description" content="Archive of JEE practice tests with answer keys, solutions, and videos (2018–2021)." />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <a href="./">JEE Practice Test Archive</a>
+      </div>
+      <nav class="nav">
+        <a href="./">Archive</a>
+        <a href="stats.html">Stats</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" id="homeApp">
+    <section class="hero card">
+      <h1>Archive</h1>
+      <p class="muted" id="summary">Loading tests…</p>
+      <div class="controls">
+        <input id="search" class="input" placeholder="Search test title / tags…" />
+        <select id="year" class="input">
+          <option value="">Year: All</option>
+          <option value="2018">2018</option>
+          <option value="2019">2019</option>
+          <option value="2020">2020</option>
+          <option value="2021">2021</option>
+        </select>
+        <select id="subject" class="input">
+          <option value="">Subject: All</option>
+          <option value="Physics">Physics</option>
+          <option value="Chemistry">Chemistry</option>
+          <option value="Math">Math</option>
+        </select>
+        <select id="tag" class="input">
+          <option value="">Tag: All</option>
+        </select>
+        <button id="clear" class="btn">Clear</button>
+      </div>
+    </section>
+
+    <section id="results" aria-live="polite"></section>
+
+    <section class="pager">
+      <button class="btn" id="loadMore">Load more</button>
+      <div class="muted" id="pageInfo"></div>
+    </section>
+
+    <footer class="foot muted">
+      Built as a static GitHub Pages site (no backend). Add tests via <code>data/tests.json</code> and <code>solutions/*.md</code>.
+    </footer>
+  </main>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
